@@ -1,0 +1,19 @@
+
+[
+  {
+    "id": 1,
+    "nome": "Interstellar",
+    "genero": "Ficção científica",
+    "dataLancamento": "2014-11-06",
+    "duracao": 169,
+    "descricao": "Uma viagem pelo espaço."
+  },
+  {
+    "id": 2,
+    "nome": "Inception",
+    "genero": "Ação",
+    "dataLancamento": "2010-07-16",
+    "duracao": 148,
+    "descricao": "Um ladrão que invade sonhos."
+  }
+]

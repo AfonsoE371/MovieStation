@@ -1,0 +1,18 @@
+# Dependências (cada um faz npm install)
+node_modules/
+
+# Build do Vite
+client/dist/
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
