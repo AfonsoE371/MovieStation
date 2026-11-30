@@ -1,11 +1,12 @@
-# gameStation
+# MovieStation
 
 Feito por: Afonso Eliseu 2224082 e Murillo Silva 2224099
 
-API:
+# API:
 
-GET- Mostrar os jogos que o utilizador possui(id, 
+GET- Mostrar os filmes que o utilizador quer ver ou planeia em ver(id, Nome, género, data de lançamento, Descrição).
 
-POST-
+POST- Inserir as informações referentes a esses filmes(Nome, género, data de lançamento, descrição).
 
-DELETE-
+DELETE- Apagar um filme quando o considerasse visto.
+
