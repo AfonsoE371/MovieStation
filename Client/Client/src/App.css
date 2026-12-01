@@ -1,0 +1,56 @@
+.app {
+  width: min(100% - 2rem, 42rem);
+  margin: 3rem auto;
+  color: #20232a;
+  font-family: Arial, sans-serif;
+}
+
+.formulario {
+  display: grid;
+  gap: 1rem;
+  max-width: 24rem;
+  margin-bottom: 2rem;
+}
+
+.formulario label {
+  display: grid;
+  gap: 0.4rem;
+  font-weight: 600;
+}
+
+.formulario input,
+.formulario select,
+.formulario button {
+  box-sizing: border-box;
+  min-height: 2.5rem;
+  padding: 0.5rem 0.65rem;
+  font: inherit;
+}
+
+.formulario button {
+  cursor: pointer;
+}
+
+.formulario button:disabled {
+  cursor: wait;
+}
+
+.erro {
+  margin: 0;
+  color: #b42318;
+}
+
+.lista-filmes {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.lista-filmes li {
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.75rem;
+  border: 1px solid #d5d8dc;
+  border-radius: 0.4rem;
+}
