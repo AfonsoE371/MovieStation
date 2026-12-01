@@ -20,19 +20,36 @@
 
 .formulario input,
 .formulario select,
-.formulario button {
+.formulario button,
+.filtros input,
+.filtros select,
+.lista-filmes button {
   box-sizing: border-box;
   min-height: 2.5rem;
   padding: 0.5rem 0.65rem;
   font: inherit;
 }
 
-.formulario button {
+.formulario button,
+.lista-filmes button {
   cursor: pointer;
 }
 
-.formulario button:disabled {
+.formulario button:disabled,
+.lista-filmes button:disabled {
   cursor: wait;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.filtros label {
+  display: grid;
+  gap: 0.4rem;
 }
 
 .erro {
