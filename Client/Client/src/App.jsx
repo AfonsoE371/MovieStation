@@ -4,13 +4,13 @@ import Formulario from './Formulario.jsx'
 import Item from './Item.jsx'
 
 const API_URL = 'http://localhost:3000/api/filmes'
-const generos = ['Ação', 'Comédia', 'Drama', 'Ficção científica', 'Terror', 'Romance']
+const genres = ['Ação', 'Comédia', 'Drama', 'Sci-Fi', 'Terror', 'Romance']
 
 function App() {
   const [filmes, setFilmes] = useState([])
   const [erroGet, setErroGet] = useState('')
   const [erroDelete, setErroDelete] = useState('')
-  const [generoFiltro, setGeneroFiltro] = useState('')
+  const [genreFiltro, setGenreFiltro] = useState('')
   const [pesquisa, setPesquisa] = useState('')
   const [apagandoIds, setApagandoIds] = useState([])
 
@@ -61,8 +61,8 @@ function App() {
 
   const termoPesquisa = pesquisa.trim().toLocaleLowerCase()
   const filmesFiltrados = filmes.filter((filme) => (
-    (!generoFiltro || filme.genero === generoFiltro) &&
-    (!termoPesquisa || filme.nome.toLocaleLowerCase().includes(termoPesquisa))
+    (!genreFiltro || filme.genre === genreFiltro) &&
+    (!termoPesquisa || filme.name.toLocaleLowerCase().includes(termoPesquisa))
   ))
 
   return (
@@ -80,12 +80,12 @@ function App() {
           <label>
             Filtrar por género
             <select
-              value={generoFiltro}
-              onChange={(evento) => setGeneroFiltro(evento.target.value)}
+              value={genreFiltro}
+              onChange={(evento) => setGenreFiltro(evento.target.value)}
             >
               <option value="">Todos os géneros</option>
-              {generos.map((genero) => (
-                <option key={genero} value={genero}>{genero}</option>
+              {genres.map((genre) => (
+                <option key={genre} value={genre}>{genre}</option>
               ))}
             </select>
           </label>

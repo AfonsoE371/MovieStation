@@ -33,24 +33,25 @@ app.get('/api/filmes', (req, res) => {
 // POST - Adicionar um filme
 app.post('/api/filmes', (req, res) => {
   const {
-    nome,
-    genero,
-    dataLancamento,
-    duracao,
-    descricao
+    name,
+    genre,
+    year,
+    Description
   } = req.body;
+  const generosPermitidos = ['Ação', 'Comédia', 'Drama', 'Sci-Fi', 'Terror', 'Romance'];
 
   // Validar os dados
   if (
-    !nome ||
-    !genero ||
-    duracao === undefined ||
-    duracao === '' ||
-    !Number.isFinite(Number(duracao)) ||
-    Number(duracao) < 0
+    !name ||
+    !genre ||
+    !generosPermitidos.includes(genre) ||
+    year === undefined ||
+    year === '' ||
+    !Number.isFinite(Number(year)) ||
+    Number(year) < 0
   ) {
     return res.status(400).json({
-      error: 'Nome, género e duração válida são obrigatórios.'
+      error: 'Name, genre and a valid year are required.'
     });
   }
 
@@ -59,11 +60,10 @@ app.post('/api/filmes', (req, res) => {
     id: filmes.length > 0
       ? Math.max(...filmes.map(f => f.id)) + 1
       : 1,
-    nome: nome.trim(),
-    genero,
-    dataLancamento: dataLancamento || '',
-    duracao: Number(duracao),
-    descricao: descricao || ''
+    name: name.trim(),
+    genre,
+    year: Number(year),
+    Description: Description || ''
   };
 
   filmes.push(novoFilme);

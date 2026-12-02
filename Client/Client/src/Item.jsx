@@ -1,8 +1,9 @@
 function Item({ filme, onDelete, apagando }) {
   return (
     <li>
-      <strong>{filme.nome}</strong>
-      <span>{filme.genero} · {filme.duracao} min</span>
+      <strong>{filme.name}</strong>
+      <span>{filme.genre} · {filme.year}</span>
+      {filme.Description && <span>{filme.Description}</span>}
       <button
         type="button"
         disabled={apagando}

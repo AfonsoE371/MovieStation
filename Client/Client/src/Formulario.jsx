@@ -3,9 +3,10 @@ import { useState } from 'react'
 const API_URL = 'http://localhost:3000/api/filmes'
 
 const formularioInicial = {
-  nome: '',
-  genero: '',
-  duracao: '',
+  name: '',
+  genre: '',
+  year: '',
+  Description: '',
 }
 
 function Formulario({ onFilmeAdicionado }) {
@@ -52,8 +53,8 @@ function Formulario({ onFilmeAdicionado }) {
           Nome
           <input
             type="text"
-            name="nome"
-            value={formulario.nome}
+            name="name"
+            value={formulario.name}
             onChange={atualizarCampo}
           />
         </label>
@@ -61,27 +62,37 @@ function Formulario({ onFilmeAdicionado }) {
         <label>
           Género
           <select
-            name="genero"
-            value={formulario.genero}
+            name="genre"
+            value={formulario.genre}
             onChange={atualizarCampo}
           >
             <option value="">Selecione um género</option>
             <option value="Ação">Ação</option>
             <option value="Comédia">Comédia</option>
             <option value="Drama">Drama</option>
-            <option value="Ficção científica">Ficção científica</option>
+            <option value="Sci-Fi">Sci-Fi</option>
             <option value="Terror">Terror</option>
             <option value="Romance">Romance</option>
           </select>
         </label>
 
         <label>
-          Duração (minutos)
+          Ano
           <input
             type="number"
-            name="duracao"
+            name="year"
             min="0"
-            value={formulario.duracao}
+            value={formulario.year}
+            onChange={atualizarCampo}
+          />
+        </label>
+
+        <label>
+          Descrição
+          <input
+            type="text"
+            name="Description"
+            value={formulario.Description}
             onChange={atualizarCampo}
           />
         </label>

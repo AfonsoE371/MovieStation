@@ -1,19 +1,37 @@
-
 [
   {
     "id": 1,
-    "nome": "Interstellar",
-    "genero": "Ficção científica",
-    "dataLancamento": "2014-11-06",
-    "duracao": 169,
-    "descricao": "Uma viagem pelo espaço."
+    "name": "Interstellar",
+    "genre": "Sci-Fi",
+    "year": 2014,
+    "Description": "Uma viagem pelo espaço."
   },
   {
     "id": 2,
-    "nome": "Inception",
-    "genero": "Ação",
-    "dataLancamento": "2010-07-16",
-    "duracao": 148,
-    "descricao": "Um ladrão que invade sonhos."
+    "name": "Inception",
+    "genre": "Ação",
+    "year": 2010,
+    "Description": "Um ladrão que invade sonhos."
+  },
+  {
+    "id": 3,
+    "name": "John Wick",
+    "genre": "Ação",
+    "year": 2014,
+    "Description": "Homem justificavelmente zangado"
+  },
+  {
+    "id": 4,
+    "name": "The Thing",
+    "genre": "Terror",
+    "year": 1984,
+    "Description": "ET parasita "
+  },
+  {
+    "id": 5,
+    "name": "Morbius",
+    "genre": "Comédia",
+    "year": 2022,
+    "Description": "Its morbin time"
   }
 ]
