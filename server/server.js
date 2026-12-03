@@ -41,7 +41,7 @@ app.get('/api/filmes/estatisticas', (req, res) => {
 
   const somaAnos = filmes.reduce((soma, filme) => soma + filme.year, 0);
   const mediaAno = total > 0
-    ? Math.round((somaAnos / total) * 10) / 10
+    ? Math.round(somaAnos / total)
     : 0;
 
   res.json({ total, porGenero, mediaAno });

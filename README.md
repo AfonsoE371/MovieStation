@@ -36,6 +36,10 @@ Recebe `{ "name", "genre", "year", "Description" }` (sem id).
 - **204** → apagado (sem corpo)
 - **404** → `{ "error": "Filme não encontrado" }`
 
+### GET /api/filmes/estatisticas
+Devolve o total de filmes, a quantidade por género e a média dos anos.
+- **200** → `{ "total": 5, "porGenero": { "Ação": 2 }, "mediaAno": 2012.8 }`
+
 ## Avaliação do colega
 
 Devido a termos decidido dividir as nossas tarefas por servidor(Murillo) e app(Afonso Eliseu) faremos uma avaliação com base no desempenho do nosso colega.
