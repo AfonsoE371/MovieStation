@@ -40,7 +40,7 @@ Recebe `{ "name", "genre", "year", "Description" }` (sem id).
 
 Devido a termos decidido dividir as nossas tarefas por servidor(Murillo) e app(Afonso Eliseu) faremos uma avaliação com base no desempenho do nosso colega.
 
-# Revisao de Murillo para Afonso
+### Revisao de Murillo para Afonso
 
 A funcionalidade permite visualizar os filmes guardados na API e apresentá-los numa lista na nossa aplicação chamada MovieStation.
 Também permite pesquisar filmes pelo nome e filtrar a lista por género.
@@ -48,7 +48,7 @@ Uma das coisas bem feitas é a atualização automática da lista quando um film
 Gostei também da organização do código, com componentes separados para o formulário e para cada item da lista.
 Uma coisa que mudaria seria adicionar mais opções de pesquisa e filtros, como pesquisar por data de lançamento ou duração do filme.
 
-# Revisão de Afonso para Murillo:
+### Revisão de Afonso para Murillo:
 
 O servidor após ser aberto através da porta 3000 ele guarda as informações no filmes.json e depois os dados são passados ou retirados de dentro desse .json através da variável filmes
 tendo uma função save garante que as informações são registradas no ficheiro ao guardar o caminho e impedir o server de funcionar até isso acontecer. O server depois tem as funções
