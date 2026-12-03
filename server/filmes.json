@@ -33,5 +33,19 @@
     "genre": "Comédia",
     "year": 2022,
     "Description": "Its morbin time"
+  },
+  {
+    "id": 6,
+    "name": "Sharknado",
+    "genre": "Ação",
+    "year": 2013,
+    "Description": "Filme acerca de como as mundanças climáticas podem lutar contra o homem através de tornados de tubarões"
+  },
+  {
+    "id": 7,
+    "name": "All Quiet on the Western Front",
+    "genre": "Ação",
+    "year": 2022,
+    "Description": "Shhh"
   }
 ]
