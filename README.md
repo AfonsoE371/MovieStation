@@ -9,7 +9,7 @@ Abrir um terminal gitbash e navegar para a pasta Client e depois navegar novamen
 npm run dev para poder abrir a app. Para a parte do server abrir um outro terminal gitbash e executar o comando npm install cors, após isso executar o comando node --watch server.js.
 Com esses 2 terminais abertos a app está funcional.
 
-### API
+## API
 
 URL Base: `http://localhost:3000`
 
@@ -35,3 +35,9 @@ Recebe `{ "name", "genre", "year", "Description" }` (sem id).
 ### DELETE /api/filmes/:id
 - **204** → apagado (sem corpo)
 - **404** → `{ "error": "Filme não encontrado" }`
+
+## Avaliação do colega
+
+Devido a termos decidido dividir as nossas tarefas por servidor(Murillo) e app(Afonso Eliseu) faremos uma avaliação com base no desempenho do nosso colega.
+
+
