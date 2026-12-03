@@ -1,8 +1,15 @@
 # MovieStation:
 
 Feito por: Afonso Eliseu 2224082 e Murillo Silva 2224099
+Tema: Website que permite registar filmes já vistos
 
-## API
+## Setup
+
+Abrir um terminal gitbash e navegar para a pasta Client e depois navegar novamente para a pasta e após isso usar no terminal o comando npm install vite, após isso usar o comando 
+npm run dev para poder abrir a app. Para a parte do server abrir um outro terminal gitbash e executar o comando npm install cors, após isso executar o comando node --watch server.js.
+Com esses 2 terminais abertos a app está funcional.
+
+### API
 
 URL Base: `http://localhost:3000`
 
