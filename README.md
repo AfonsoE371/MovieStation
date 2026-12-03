@@ -40,4 +40,11 @@ Recebe `{ "name", "genre", "year", "Description" }` (sem id).
 
 Devido a termos decidido dividir as nossas tarefas por servidor(Murillo) e app(Afonso Eliseu) faremos uma avaliação com base no desempenho do nosso colega.
 
+Revisao de Murillo para Afonso
+
+A funcionalidade permite visualizar os filmes guardados na API e apresentá-los numa lista na nossa aplicação chamada MovieStation.
+Também permite pesquisar filmes pelo nome e filtrar a lista por género.
+Uma das coisas bem feitas é a atualização automática da lista quando um filme é adicionado ou eliminado, assim como o tratamento de erros.
+Gostei também da organização do código, com componentes separados para o formulário e para cada item da lista.
+Uma coisa que mudaria seria adicionar mais opções de pesquisa e filtros, como pesquisar por data de lançamento ou duração do filme.
 
