@@ -52,6 +52,17 @@
   gap: 0.4rem;
 }
 
+.estatisticas {
+  margin-bottom: 2rem;
+  padding: 0.75rem;
+  border: 1px solid #d5d8dc;
+  border-radius: 0.4rem;
+}
+
+.estatisticas ul {
+  margin: 0.5rem 0 0;
+}
+
 .erro {
   margin: 0;
   color: #b42318;

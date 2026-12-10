@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import './App.css'
 import Formulario from './Formulario.jsx'
 import Item from './Item.jsx'
+import Estatisticas from './Estatisticas.jsx'
 
 const API_URL = 'http://localhost:3000/api/filmes'
 const genres = ['Ação', 'Comédia', 'Drama', 'Sci-Fi', 'Terror', 'Romance']
@@ -13,6 +14,8 @@ function App() {
   const [genreFiltro, setGenreFiltro] = useState('')
   const [pesquisa, setPesquisa] = useState('')
   const [apagandoIds, setApagandoIds] = useState([])
+  const [versaoEstatisticas, setVersaoEstatisticas] = useState(0)
+  const [ordemAno, setOrdemAno] = useState(null)
 
   useEffect(() => {
     async function carregarFilmes() {
@@ -34,6 +37,7 @@ function App() {
 
   function adicionarFilme(filme) {
     setFilmes((filmesAtuais) => [...filmesAtuais, filme])
+    setVersaoEstatisticas((versao) => versao + 1)
   }
 
   async function apagarFilme(id) {
@@ -52,6 +56,7 @@ function App() {
       }
 
       setFilmes((filmesAtuais) => filmesAtuais.filter((filme) => filme.id !== id))
+      setVersaoEstatisticas((versao) => versao + 1)
     } catch (erro) {
       setErroDelete(erro.message || 'Não foi possível apagar o filme.')
     } finally {
@@ -64,12 +69,19 @@ function App() {
     (!genreFiltro || filme.genre === genreFiltro) &&
     (!termoPesquisa || filme.name.toLocaleLowerCase().includes(termoPesquisa))
   ))
+  const filmesOrdenados = [...filmesFiltrados].sort((filmeA, filmeB) => {
+    if (!ordemAno) return 0
+    return ordemAno === 'asc'
+      ? filmeA.year - filmeB.year
+      : filmeB.year - filmeA.year
+  })
 
   return (
     <main className="app">
       <h1>MovieStation</h1>
 
       <Formulario onFilmeAdicionado={adicionarFilme} />
+      <Estatisticas versao={versaoEstatisticas} />
 
       <section aria-labelledby="lista-titulo">
         <h2 id="lista-titulo">Filmes</h2>
@@ -98,6 +110,20 @@ function App() {
               onChange={(evento) => setPesquisa(evento.target.value)}
             />
           </label>
+
+          <button
+            type="button"
+            onClick={() => setOrdemAno((atual) => {
+              if (atual === null || atual === 'desc') return 'asc'
+              return 'desc'
+            })}
+          >
+            {ordemAno === 'asc'
+              ? 'Ordenar ano: maior primeiro'
+              : ordemAno === 'desc'
+                ? 'Ordenar ano: menor primeiro'
+                : 'Ordenar por ano'}
+          </button>
         </div>
 
         <p aria-live="polite">A mostrar {filmesFiltrados.length} de {filmes.length}</p>
@@ -106,7 +132,7 @@ function App() {
           <p>Não foram encontrados filmes.</p>
         )}
         <ul className="lista-filmes">
-          {filmesFiltrados.map((filme) => (
+          {filmesOrdenados.map((filme) => (
             <Item
               key={filme.id}
               filme={filme}
